@@ -1,0 +1,25 @@
+{
+  "name": "hirall-auth",
+  "version": "1.0.0",
+  "description": "Hirall authentication pages inspired by Adobe Express design",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx serve .",
+    "dev": "npx serve . -l 3000",
+    "build": "echo 'Build completed - static files ready'",
+    "preview": "npx serve . -l 3000"
+  },
+  "keywords": [
+    "hirall",
+    "authentication",
+    "login",
+    "signup",
+    "react",
+    "typescript"
+  ],
+  "author": "Hirall Team",
+  "license": "MIT",
+  "devDependencies": {
+    "serve": "^14.2.1"
+  }
+}
