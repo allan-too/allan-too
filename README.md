@@ -1,54 +1,124 @@
-👋 Hi, I'm Kipchirchir Too
+# Hirall Authentication Page
 
-🎯 **Front-End Developer | Law Student | Virtual Assistant | Writer**
+A modern, responsive login and signup page built with React, TypeScript, and CSS, inspired by Adobe Express's design aesthetic.
 
-Welcome to my GitHub! I'm a versatile and driven professional with a unique blend of technical and academic skills. I specialize in **front-end web development**, **SEO content writing**, **virtual assistance**, and **academic research**. With over **3 years of experience** in digital services, I build powerful, responsive, and user-focused web applications.
+## Features
 
----
+- ✨ **Modern Design**: Clean, professional interface with glassmorphism effects
+- 🔄 **Toggle Between Modes**: Seamlessly switch between Sign In and Sign Up forms
+- 📱 **Responsive Layout**: Optimized for all device sizes
+- 🎨 **Hirall Branding**: Features the official Hirall logo and color scheme
+- 🔐 **Form Validation**: Basic client-side validation for form inputs
+- 🌐 **Google OAuth**: Google sign-in button (ready for integration)
+- 🎭 **Smooth Animations**: Subtle hover effects and floating background elements
 
-## 🚀 Tech Stack
+## Tech Stack
 
-- **Languages**: HTML5, CSS3, JavaScript, JSX
-- **Frameworks**: React.js
-- **Tools**: Git & GitHub, VS Code, Formspree
-- **Design**: Figma, Canva
-- **Other**: SEO Writing, Content Strategy, Virtual Assistance
+- **React 18** with TypeScript
+- **Vite** for fast development and building
+- **CSS3** with modern features (backdrop-filter, CSS Grid, Flexbox)
+- **Poppins** font family for typography
 
----
+## Getting Started
 
-## 📚 Education & Certifications
+### Prerequisites
 
-🎓 **Bachelor of Law**, University of Nairobi  
-🎓 **Diploma in Software Engineering**, Moringa School  
-📜 Certified by **FreeCodeCamp**, **HubSpot Academy**, and **Simplilearn**
+- Node.js (version 16 or higher)
+- npm or yarn package manager
 
----
+### Installation
 
-## 🌟 Featured Projects
+1. Clone the repository or navigate to the project directory
+2. Install dependencies:
+   ```bash
+   npm install
+   ```
 
-- 🛍️ **KilanCorp** – A Kenyan realtime political app  
-- 🎓 **Advanced Student Management System** – A comprehensive school admin platform  
-- 🍔 **Glovo-style Food Delivery Website** – A responsive delivery service UI/UX in progress  
-- 📝 **KilanFlux Writers (React Rebuild)** – Revamping a writing agency site with React
+### Development
 
----
+Start the development server:
+```bash
+npm run dev
+```
 
-## 📫 Let’s Connect
+The application will open in your browser at `http://localhost:3000`
 
-📧 Email: [kipchirchirtoo01@gmail.com](mailto:kipchirchirtoo01@gmail.com)  
-🌐 Portfolio:https://kipchirchirportfolio.netlify.app/ 
-💼 Company: https://kilanflux.vercel.app/
+### Building for Production
 
----
+Build the project for production:
+```bash
+npm run build
+```
 
-## 💡 Fun Facts
+Preview the production build:
+```bash
+npm run preview
+```
 
-- 🧠 I'm deeply interested in the intersection between **technology and law**
-- ✍️ I've worked as a **ghostwriter and academic writer** for international clients
-- 🌍 Based in **Nairobi, Kenya** 🇰🇪
+## Project Structure
 
----
+```
+src/
+├── components/
+│   ├── AuthForm.tsx      # Main authentication form component
+│   └── HirallLogo.tsx    # Hirall logo SVG component
+├── App.tsx               # Main application component
+├── App.css               # Main application styles
+├── index.css             # Global styles and CSS reset
+└── main.tsx              # Application entry point
 
-> “Code is the law – and I write both.”
+public/
+└── hirall-logo.svg       # Hirall logo SVG file
+```
 
-Thanks for stopping by! Feel free to explore my repositories, fork a project, or collaborate with me.
+## Customization
+
+### Colors
+The primary brand colors used are:
+- **Primary Purple**: `#330072` (Cadbury purple)
+- **Secondary Purple**: `#4c1d95`
+- **Text Colors**: `#1f2937` (dark), `#6b7280` (medium), `#9ca3af` (light)
+
+### Styling
+- Modify `src/App.css` for component-specific styles
+- Update `src/index.css` for global styles
+- The design uses CSS custom properties and modern CSS features
+
+## Form Fields
+
+### Sign In Mode
+- Email address
+- Password
+- Forgot password link
+- Google OAuth button
+
+### Sign Up Mode
+- First name
+- Last name
+- Email address
+- Password
+- Confirm password
+- Google OAuth button
+
+## Browser Support
+
+- Chrome (latest)
+- Firefox (latest)
+- Safari (latest)
+- Edge (latest)
+
+## Contributing
+
+1. Fork the repository
+2. Create a feature branch
+3. Make your changes
+4. Test thoroughly
+5. Submit a pull request
+
+## License
+
+This project is created for Hirall and follows the brand guidelines and design principles.
+
+## Support
+
+For any questions or issues, please refer to the project documentation or contact the development team.
